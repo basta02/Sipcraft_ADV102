@@ -102,7 +102,7 @@ export default function EditRecipe({ route, navigation }) {
           showsVerticalScrollIndicator={false}
         >
 
-          {/* HEADER (BACK BUTTON + TITLE INLINE) */}
+          {/* HEADER */}
           <View
             style={{
               flexDirection: "row",

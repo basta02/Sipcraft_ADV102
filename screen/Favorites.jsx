@@ -48,7 +48,7 @@ export default function Favorites({ navigation }) {
   return (
     <View style={{ flex: 1, backgroundColor: "#F5F1EA" }}>
 
-      {/* HEADER (CENTERED FIX) */}
+      {/* HEADER*/}
       <View
         style={{
           paddingTop: 50,

@@ -28,7 +28,6 @@ export default function RecipeDetail({ route, navigation }) {
       style={{ flex: 1, backgroundColor: "#F5F1EA" }}
       showsVerticalScrollIndicator={false}
     >
-      {/* GREEN ACCENT BAR */}
       <View
         style={{
           height: 6,

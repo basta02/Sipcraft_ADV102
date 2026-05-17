@@ -16,7 +16,6 @@ export default function Landing({ navigation }) {
         padding: 20,
       }}
     >
-      {/* subtle green accents */}
       <View
         style={{
           position: "absolute",
@@ -79,10 +78,8 @@ export default function Landing({ navigation }) {
           padding: 25,
           overflow: "hidden",
 
-          // glass base
           backgroundColor: "rgba(255,255,255,0.25)",
 
-          // subtle green glass border
           borderWidth: 1,
           borderColor: "rgba(63,95,74,0.25)",
         }}

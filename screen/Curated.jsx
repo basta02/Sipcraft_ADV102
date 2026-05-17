@@ -51,7 +51,7 @@ export default function Curated({ navigation }) {
   return (
     <View style={{ flex: 1, backgroundColor: "#F5F1EA" }}>
 
-      {/* HEADER (MATCHED WITH FAVORITES STYLE) */}
+      {/* HEADER*/}
       <View
         style={{
           paddingTop: 50,
@@ -143,7 +143,7 @@ export default function Curated({ navigation }) {
                   resizeMode="cover"
                 />
 
-                {/* NAME OVERLAY (MATCHED STYLE) */}
+                {/* NAME OVERLAY */}
                 <View
                   style={{
                     position: "absolute",
@@ -166,7 +166,7 @@ export default function Curated({ navigation }) {
                 </View>
               </TouchableOpacity>
 
-              {/* DELETE BUTTON (MATCHED STYLE) */}
+              {/* DELETE BUTTON*/}
               <TouchableOpacity
                 onPress={() => handleDelete(item.id)}
                 style={{

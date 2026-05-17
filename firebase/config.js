@@ -4,7 +4,6 @@ import { initializeAuth, getReactNativePersistence } from "firebase/auth";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
 
-// 🔥 YOUR FIREBASE CONFIG (replace with your own from Firebase console)
 const firebaseConfig = {
     apiKey: "AIzaSyDv3eKOcda8e-zByhbbm-48RZEX3S5MT0I",
     authDomain: "sipcraft-32050.firebaseapp.com",
@@ -17,13 +16,10 @@ const firebaseConfig = {
 
 const app = initializeApp(firebaseConfig);
 
-// 🔥 AUTH (ONLY ONCE)
 const auth = initializeAuth(app, {
   persistence: getReactNativePersistence(AsyncStorage),
 });
 
-// 🔥 FIRESTORE
 const db = getFirestore(app);
 
-// ✅ EXPORT ONCE ONLY
 export { auth, db };

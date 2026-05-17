@@ -10,7 +10,7 @@ import RecipeDetail from "./screen/RecipeDetail";
 import Favorites from "./screen/Favorites";
 import Landing from "./screen/Landing";
 import Curated from "./screen/Curated";
-import EditRecipe from "./screen/EditRecipe"; // ✅ IMPORT HERE (TOP ONLY)
+import EditRecipe from "./screen/EditRecipe"; 
 
 const Stack = createNativeStackNavigator();
 
